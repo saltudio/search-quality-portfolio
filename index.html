@@ -6,105 +6,115 @@
 <title>Achmad Faizal — Search Quality Evaluator, Indonesian</title>
 <meta name="description" content="Achmad Faizal, Indonesian Search Quality Evaluator onboarding for RWS Project Callisto. TrainAI qualification exam 90%, 100%, 92%.">
 <style>
-:root{--ink:#17201c;--muted:#5b665f;--paper:#f7f5ef;--card:#fffdf8;--line:#ddd8ca;--accent:#0f766e;--accent2:#c2410c;--radius:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
-a{color:var(--accent);text-underline-offset:3px}a:focus-visible{outline:3px solid var(--accent2);outline-offset:3px;border-radius:4px}
-.wrap{width:min(1120px,calc(100% - 40px));margin:0 auto}
-header{padding:22px 0;border-bottom:1px solid var(--line)}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
-.brand{font-weight:800;letter-spacing:-.02em}.brand span{color:var(--accent)}
-.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}.navlinks a{color:var(--ink);text-decoration:none}.navlinks a:hover{color:var(--accent)}
-.hero{padding:72px 0 56px;display:grid;grid-template-columns:1.35fr .65fr;gap:48px;align-items:start}
-.eyebrow{font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin:0 0 14px}
-h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:1.02;letter-spacing:-.045em;margin:0 0 20px}
-.lede{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--muted);max-width:42rem;margin:0 0 28px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-block;padding:12px 18px;border-radius:999px;text-decoration:none;font-weight:700;border:1px solid var(--ink)}
-.btn.primary{background:var(--ink);color:#fff}.btn.secondary{color:var(--ink);background:transparent}
-.status{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.status h2{font-size:1rem;margin:0 0 14px}.status p{margin:0;color:var(--muted)}
-.pill{display:inline-block;background:#ccfbf1;color:#115e59;font-weight:800;font-size:.82rem;padding:5px 10px;border-radius:999px;margin-bottom:14px}
-section{padding:48px 0;border-top:1px solid var(--line)}
-h2.title{font-size:clamp(1.7rem,3.5vw,2.5rem);letter-spacing:-.03em;line-height:1.1;margin:0 0 12px}
-.sub{color:var(--muted);max-width:46rem;margin:0 0 28px}
-.scores{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.score{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.score strong{display:block;font-size:2.6rem;line-height:1;letter-spacing:-.04em;color:var(--accent)}
-.score span{display:block;margin-top:10px;font-weight:700}.score p{margin:4px 0 0;color:var(--muted);font-size:.95rem}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
-.card h3{margin:0 0 8px;font-size:1.05rem}.card p{margin:0;color:var(--muted)}
-.timeline{display:grid;gap:0;max-width:760px}
-.step{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
-.step:last-child{border-bottom:0}.step time{font-weight:800;color:var(--accent2)}.step h3{margin:0 0 4px}.step p{margin:0;color:var(--muted)}
-.note{background:#17201c;color:#f7f5ef;border-radius:var(--radius);padding:28px}
-.note h2{margin:0 0 8px}.note p{margin:0;color:#d6ddd8;max-width:52rem}
-footer{padding:36px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:48px}.scores,.grid{grid-template-columns:1fr}.step{grid-template-columns:1fr;gap:4px}.wrap{width:min(100% - 32px,1120px)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{--ink:#111;--muted:#6b6b6b;--line:#e7e7e7;--bg:#fff;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(640px,calc(100% - 48px));margin:0 auto}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #cfcfcf;transition:border-color .2s var(--ease),color .2s var(--ease)}
+a:hover{border-color:var(--ink)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+header{padding:28px 0 0;display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--muted)}
+header .name{color:var(--ink);font-weight:600}
+nav{display:flex;gap:20px}
+nav a{border:0;color:var(--muted)}nav a:hover{color:var(--ink)}
+main{padding:88px 0 24px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 20px}
+h1{font-size:clamp(30px,6vw,40px);line-height:1.15;letter-spacing:-.03em;font-weight:600;margin:0 0 20px}
+.lede{color:var(--muted);font-size:16px;margin:0 0 32px;max-width:34rem}
+.links{display:flex;gap:24px;font-size:14px}
+section{padding:56px 0 0}
+h2{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+.sub{color:var(--muted);margin:0 0 24px}
+.scores{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.score{padding:24px 16px 24px 0}
+.score strong{display:block;font-size:32px;font-weight:600;letter-spacing:-.03em;line-height:1}
+.score span{display:block;margin-top:10px;font-size:13px;font-weight:600}
+.score p{margin:2px 0 0;color:var(--muted);font-size:13px;line-height:1.5}
+.rows{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
+.row h3{margin:0;font-size:14px;font-weight:600}
+.row p{margin:0;color:var(--muted);font-size:14px}
+.row time{color:var(--muted);font-size:13px;white-space:nowrap}
+.note{color:var(--muted);font-size:14px;margin:0}
+footer{margin-top:72px;padding:24px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px}
+footer .links{gap:20px;font-size:13px}
+.reveal{opacity:0;transform:translateY(8px);animation:rise .6s var(--ease) forwards}
+@keyframes rise{to{opacity:1;transform:none}}
+.d1{animation-delay:.05s}.d2{animation-delay:.12s}.d3{animation-delay:.19s}.d4{animation-delay:.26s}
+@media(max-width:560px){
+ main{padding-top:56px}
+ .scores{grid-template-columns:1fr}
+ .score{padding:18px 0;border-bottom:1px solid var(--line)}
+ .score:last-child{border-bottom:0}
+ .row{grid-template-columns:1fr;gap:2px}
+ nav{gap:14px}
+}
+@media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}a{transition:none}}
 </style>
 </head>
 <body>
-<header><div class="wrap"><nav aria-label="Main">
-<div class="brand">Achmad Faizal <span>/ Search Quality</span></div>
-<div class="navlinks"><a href="#qualification">Qualification</a><a href="#skills">Skills</a><a href="#timeline">Timeline</a><a href="https://www.linkedin.com/in/24achmadfaizal">LinkedIn</a></div>
-</nav></div></header>
-<main class="wrap">
-<div class="hero">
-<div>
-<p class="eyebrow">RWS Project Callisto · Indonesian</p>
-<h1>Search Quality Evaluator, Indonesian.</h1>
-<p class="lede">I evaluate Indonesian search results against written guidelines, with careful attention to user intent, relevance, and consistent judgement. Currently onboarding with RWS for Project Callisto.</p>
-<div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/24achmadfaizal">Connect on LinkedIn</a><a class="btn secondary" href="https://saltudio.github.io/media-programmer-portfolio/">3D animation portfolio</a></div>
+<div class="wrap">
+<header>
+<span class="name">Achmad Faizal</span>
+<nav aria-label="Main">
+<a href="#qualification">Qualification</a>
+<a href="#skills">Skills</a>
+<a href="#timeline">Timeline</a>
+<a href="https://www.linkedin.com/in/24achmadfaizal">LinkedIn</a>
+</nav>
+</header>
+<main>
+<p class="eyebrow reveal">RWS Project Callisto · Indonesian</p>
+<h1 class="reveal d1">Search Quality Evaluator, Indonesian.</h1>
+<p class="lede reveal d2">I evaluate Indonesian search results against written guidelines, with careful attention to user intent, relevance, and consistent judgement. Currently onboarding with RWS for Project Callisto.</p>
+<div class="links reveal d3">
+<a href="https://www.linkedin.com/in/24achmadfaizal">Connect on LinkedIn</a>
+<a href="https://saltudio.github.io/media-programmer-portfolio/">3D animation portfolio</a>
 </div>
-<aside class="status" aria-label="Current status">
-<span class="pill">Onboarding · Dec 2026</span>
-<h2>Current status</h2>
-<p>RWS Workzone account created. Qualification training and exam completed. Hallo English Reading and Writing assessment completed.</p>
-</aside>
-</div>
+<p class="sub reveal d4" style="margin-top:40px">Onboarding, Dec 2026. RWS Workzone account created. Qualification training and exam completed. Hallo English Reading and Writing assessment completed.</p>
 
 <section id="qualification">
-<h2 class="title">Qualification results</h2>
+<h2>Qualification results</h2>
 <p class="sub">RWS TrainAI Project Callisto qualification: training modules 1 to 5, module quizzes, and a three phase Final Qualification Exam.</p>
 <div class="scores">
-<article class="score"><strong>90%</strong><span>Phase 1</span><p>General knowledge and logical reasoning</p></article>
-<article class="score"><strong>100%</strong><span>Phase 2</span><p>Search Quality theory</p></article>
-<article class="score"><strong>92%</strong><span>Phase 3</span><p>Search Quality practical rating</p></article>
+<div class="score"><strong>90%</strong><span>Phase 1</span><p>General knowledge and logical reasoning</p></div>
+<div class="score"><strong>100%</strong><span>Phase 2</span><p>Search Quality theory</p></div>
+<div class="score"><strong>92%</strong><span>Phase 3</span><p>Search Quality practical rating</p></div>
 </div>
 </section>
 
 <section id="skills">
-<h2 class="title">What I bring</h2>
+<h2>What I bring</h2>
 <p class="sub">Native Indonesian judgement, working English, and a public sector IT background built on documented procedures and consistent decisions.</p>
-<div class="grid">
-<article class="card"><h3>Indonesian language</h3><p>Native speaker, lived in Indonesia. Reads intent, register, and local context in Indonesian queries and results.</p></article>
-<article class="card"><h3>English B2</h3><p>Independent user. Hallo English Reading and Writing assessment completed for Project Callisto.</p></article>
-<article class="card"><h3>Guideline based rating</h3><p>Applies written rating guidelines as written, checks edge cases against the guideline, keeps decisions consistent.</p></article>
-<article class="card"><h3>Search quality</h3><p>User intent, relevance, result quality, and page quality judgement for Indonesian search.</p></article>
-<article class="card"><h3>Data annotation</h3><p>AI training and evaluation experience, including micro1 Certified AI Video Evaluator, December 2026.</p></article>
-<article class="card"><h3>IT professional</h3><p>Functional IT Official (Pranata Komputer), Pemerintah Daerah Tulungagung, since January 2021.</p></article>
+<div class="rows">
+<div class="row"><h3>Indonesian language</h3><p>Native speaker, lived in Indonesia. Reads intent, register, and local context in Indonesian queries and results.</p></div>
+<div class="row"><h3>English B2</h3><p>Independent user. Hallo English Reading and Writing assessment completed for Project Callisto.</p></div>
+<div class="row"><h3>Guideline based rating</h3><p>Applies written rating guidelines as written, checks edge cases against the guideline, keeps decisions consistent.</p></div>
+<div class="row"><h3>Search quality</h3><p>User intent, relevance, result quality, and page quality judgement for Indonesian search.</p></div>
+<div class="row"><h3>Data annotation</h3><p>AI training and evaluation experience, including micro1 Certified AI Video Evaluator, December 2026.</p></div>
+<div class="row"><h3>IT professional</h3><p>Functional IT Official (Pranata Komputer), Pemerintah Daerah Tulungagung, since January 2021.</p></div>
 </div>
 </section>
 
 <section id="timeline">
-<h2 class="title">Project Callisto timeline</h2>
-<div class="timeline">
-<div class="step"><time>Dec 2026</time><div><h3>Application and language test</h3><p>Applied as Search Engine Evaluator, Indonesian. Language Knowledge Test completed at Independent user level.</p></div></div>
-<div class="step"><time>Dec 2026</time><div><h3>TrainAI qualification</h3><p>Modules 1 to 5 and module quizzes completed. Final Qualification Exam passed in three phases: 90%, 100%, 92%.</p></div></div>
-<div class="step"><time>Dec 2026</time><div><h3>English assessment</h3><p>Hallo English Reading and Writing assessment completed.</p></div></div>
-<div class="step"><time>30 Dec 2026</time><div><h3>Onboarding</h3><p>RWS Workzone account created by RWS Supply Chain. Profile setup in progress.</p></div></div>
+<h2>Project Callisto timeline</h2>
+<div class="rows">
+<div class="row"><time>Dec 2026</time><p><strong style="color:var(--ink)">Application and language test.</strong> Applied as Search Engine Evaluator, Indonesian. Language Knowledge Test completed at Independent user level.</p></div>
+<div class="row"><time>Dec 2026</time><p><strong style="color:var(--ink)">TrainAI qualification.</strong> Modules 1 to 5 and module quizzes completed. Final Qualification Exam passed in three phases: 90%, 100%, 92%.</p></div>
+<div class="row"><time>Dec 2026</time><p><strong style="color:var(--ink)">English assessment.</strong> Hallo English Reading and Writing assessment completed.</p></div>
+<div class="row"><time>30 Dec 2026</time><p><strong style="color:var(--ink)">Onboarding.</strong> RWS Workzone account created by RWS Supply Chain. Profile setup in progress.</p></div>
 </div>
 </section>
 
 <section>
-<div class="note">
 <h2>Confidentiality</h2>
-<p>No client task data, queries, ratings, screenshots, or internal guidelines are published on this page. It records qualification and onboarding status only.</p>
-</div>
+<p class="note">No client task data, queries, ratings, screenshots, or internal guidelines are published on this page. It records qualification and onboarding status only.</p>
 </section>
 </main>
-<footer><div class="wrap"><span>Achmad Faizal · Tulungagung, Indonesia</span><span><a href="https://www.linkedin.com/in/24achmadfaizal">LinkedIn</a> · <a href="https://saltudio.github.io/media-programmer-portfolio/">3D portfolio</a></span></div></footer>
+<footer>
+<span>Achmad Faizal · Tulungagung, Indonesia</span>
+<span class="links"><a href="https://www.linkedin.com/in/24achmadfaizal">LinkedIn</a><a href="https://saltudio.github.io/media-programmer-portfolio/">3D portfolio</a></span>
+</footer>
+</div>
 </body>
 </html>
