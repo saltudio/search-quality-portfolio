@@ -5,34 +5,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Achmad Faizal — Search Quality Evaluator, Indonesian</title>
 <meta name="description" content="Achmad Faizal, Indonesian Search Quality Evaluator onboarding for RWS Project Callisto. TrainAI qualification exam 90%, 100%, 92%.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='14' cy='14' r='9' fill='none' stroke='%236d28d9' stroke-width='4'/%3E%3Cpath d='M21 21 L28 28' stroke='%23ff6b4a' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
-:root{--ink:#111;--muted:#6b6b6b;--line:#e7e7e7;--bg:#fff;--ease:cubic-bezier(.22,1,.36,1)}
+:root{--ink:#1a1426;--muted:#655e73;--line:#e9e2f2;--bg:#fffcf7;--violet:#6d28d9;--coral:#ff6b4a;--teal:#0e9f8a;--amber:#e8a100;--blue:#2563eb;--ease:cubic-bezier(.22,1,.36,1)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 15px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
 .wrap{width:min(640px,calc(100% - 48px));margin:0 auto}
-a{color:inherit;text-decoration:none;border-bottom:1px solid #cfcfcf;transition:border-color .2s var(--ease),color .2s var(--ease)}
-a:hover{border-color:var(--ink)}
-a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+a{color:inherit;text-decoration:none;border-bottom:1px solid #cdbfe8;transition:border-color .2s var(--ease),color .2s var(--ease)}
+a:hover{border-color:var(--violet);color:var(--violet)}
+a:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
 header{padding:28px 0 0;display:flex;justify-content:space-between;align-items:baseline;font-size:13px;color:var(--muted)}
 header .name{color:var(--ink);font-weight:600}
 nav{display:flex;gap:20px}
-nav a{border:0;color:var(--muted)}nav a:hover{color:var(--ink)}
+nav a{border:0;color:var(--muted)}nav a:hover{color:var(--violet)}
 main{padding:88px 0 24px}
-.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 20px}
+.eyebrow{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--violet);font-weight:600;margin:0 0 20px;display:flex;align-items:center;gap:8px}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--coral);flex:none}
+.hero{display:grid;grid-template-columns:1fr 210px;gap:36px;align-items:center}
+.hero-art{width:210px;height:auto;display:block}
+.orbit{transform-origin:110px 105px;animation:spin 36s linear infinite}
+.floaty{animation:floaty 5s var(--ease) infinite alternate}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-6px)}}
 h1{font-size:clamp(30px,6vw,40px);line-height:1.15;letter-spacing:-.03em;font-weight:600;margin:0 0 20px}
 .lede{color:var(--muted);font-size:16px;margin:0 0 32px;max-width:34rem}
 .links{display:flex;gap:24px;font-size:14px}
 section{padding:56px 0 0}
-h2{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 8px}
+h2{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin:0 0 8px;display:flex;align-items:center;gap:8px}
+h2::before{content:"";width:18px;height:3px;border-radius:2px;background:var(--violet)}
+section:nth-of-type(2) h2::before{background:var(--teal)}
+section:nth-of-type(3) h2::before{background:var(--coral)}
+section:nth-of-type(4) h2::before{background:var(--amber)}
 .sub{color:var(--muted);margin:0 0 24px}
 .scores{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
 .score{padding:24px 16px 24px 0}
+.score:nth-child(1) strong{color:var(--violet)}
+.score:nth-child(2) strong{color:var(--teal)}
+.score:nth-child(3) strong{color:var(--coral)}
 .score strong{display:block;font-size:32px;font-weight:600;letter-spacing:-.03em;line-height:1}
 .score span{display:block;margin-top:10px;font-size:13px;font-weight:600}
 .score p{margin:2px 0 0;color:var(--muted);font-size:13px;line-height:1.5}
 .rows{border-top:1px solid var(--line)}
 .row{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:18px 0;border-bottom:1px solid var(--line)}
-.row h3{margin:0;font-size:14px;font-weight:600}
+.row h3{margin:0;font-size:14px;font-weight:600;display:flex;align-items:baseline;gap:8px}
+.row h3::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--violet);flex:none;transform:translateY(-1px)}
+.row:nth-child(2) h3::before{background:var(--blue)}
+.row:nth-child(3) h3::before{background:var(--teal)}
+.row:nth-child(4) h3::before{background:var(--coral)}
+.row:nth-child(5) h3::before{background:var(--amber)}
+.row:nth-child(6) h3::before{background:var(--violet)}
 .row p{margin:0;color:var(--muted);font-size:14px}
 .row time{color:var(--muted);font-size:13px;white-space:nowrap}
 .note{color:var(--muted);font-size:14px;margin:0}
@@ -43,13 +64,15 @@ footer .links{gap:20px;font-size:13px}
 .d1{animation-delay:.05s}.d2{animation-delay:.12s}.d3{animation-delay:.19s}.d4{animation-delay:.26s}
 @media(max-width:560px){
  main{padding-top:56px}
+ .hero{grid-template-columns:1fr;gap:8px}
+ .hero-art{width:168px;margin-top:8px}
  .scores{grid-template-columns:1fr}
  .score{padding:18px 0;border-bottom:1px solid var(--line)}
  .score:last-child{border-bottom:0}
  .row{grid-template-columns:1fr;gap:2px}
  nav{gap:14px}
 }
-@media(prefers-reduced-motion:reduce){.reveal{animation:none;opacity:1;transform:none}a{transition:none}}
+@media(prefers-reduced-motion:reduce){.reveal,.orbit,.floaty{animation:none;opacity:1;transform:none}a{transition:none}}
 </style>
 </head>
 <body>
@@ -64,12 +87,46 @@ footer .links{gap:20px;font-size:13px}
 </nav>
 </header>
 <main>
+<div class="hero">
+<div>
 <p class="eyebrow reveal">RWS Project Callisto · Indonesian</p>
 <h1 class="reveal d1">Search Quality Evaluator, Indonesian.</h1>
 <p class="lede reveal d2">I evaluate Indonesian search results against written guidelines, with careful attention to user intent, relevance, and consistent judgement. Currently onboarding with RWS for Project Callisto.</p>
 <div class="links reveal d3">
 <a href="https://www.linkedin.com/in/24achmadfaizal">Connect on LinkedIn</a>
 <a href="https://saltudio.github.io/media-programmer-portfolio/">3D animation portfolio</a>
+</div>
+</div>
+<svg class="hero-art reveal d2" viewBox="0 0 220 210" role="img" aria-label="Illustration of a magnifier over ranked search results, with an orbit ring">
+<defs>
+<linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#6d28d9"/><stop offset="1" stop-color="#ff6b4a"/>
+</linearGradient>
+</defs>
+<g class="orbit" fill="none">
+<ellipse cx="110" cy="105" rx="100" ry="42" stroke="#cdbfe8" stroke-width="1.5" stroke-dasharray="3 6" transform="rotate(-18 110 105)"/>
+<circle cx="196" cy="72" r="5" fill="#e8a100" stroke="none"/>
+<circle cx="28" cy="140" r="4" fill="#0e9f8a" stroke="none"/>
+<circle cx="150" cy="160" r="3.5" fill="#2563eb" stroke="none"/>
+</g>
+<g class="floaty">
+<rect x="42" y="34" width="136" height="142" rx="14" fill="#ffffff" stroke="#e9e2f2"/>
+<rect x="58" y="52" width="104" height="18" rx="9" fill="#f3edfb"/>
+<circle cx="70" cy="61" r="4" fill="none" stroke="#6d28d9" stroke-width="2"/>
+<path d="M73 64 L77 68" stroke="#ff6b4a" stroke-width="2" stroke-linecap="round"/>
+<rect x="84" y="58" width="52" height="6" rx="3" fill="#cdbfe8"/>
+<rect x="58" y="86" width="72" height="7" rx="3.5" fill="#1a1426"/>
+<rect x="58" y="99" width="104" height="5" rx="2.5" fill="#ddd5ec"/>
+<rect x="58" y="108" width="88" height="5" rx="2.5" fill="#ddd5ec"/>
+<rect x="58" y="122" width="34" height="12" rx="6" fill="#0e9f8a"/>
+<rect x="98" y="122" width="34" height="12" rx="6" fill="#e8a100"/>
+<rect x="138" y="122" width="24" height="12" rx="6" fill="#2563eb"/>
+<rect x="58" y="146" width="56" height="7" rx="3.5" fill="#1a1426" opacity=".55"/>
+<rect x="58" y="159" width="96" height="5" rx="2.5" fill="#ddd5ec"/>
+<circle cx="150" cy="140" r="26" fill="#ffffff" fill-opacity=".25" stroke="url(#lens)" stroke-width="7"/>
+<path d="M168 158 L192 182" stroke="#ff6b4a" stroke-width="9" stroke-linecap="round"/>
+</g>
+</svg>
 </div>
 <p class="sub reveal d4" style="margin-top:40px">Onboarding, Dec 2026. RWS Workzone account created. Qualification training and exam completed. Hallo English Reading and Writing assessment completed.</p>
 
